@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RUTZ HAIRCUTZ HOME CARE</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.card{
+    width:350px;
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 25px rgba(0,0,0,.5);
+}
+
+img{
+    width:120px;
+    margin-bottom:20px;
+}
+
+h1{
+    color:#D4AF37;
+}
+
+a{
+    display:block;
+    margin:15px 0;
+    padding:15px;
+    text-decoration:none;
+    background:#D4AF37;
+    color:#000;
+    border-radius:12px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<h1>RUTZ HAIRCUTZ</h1>
+
+<p>Fresh Cut • Fresh Style</p>
+
+<a href="https://wa.me/6281646889845?text=Halo%20RUTZ%20HAIRCUTZ%20HOME%20CARE,%20saya%20ingin%20booking." target="_blank">
+📅 BOOK NOW
+</a>
+
+<a href="https://instagram.com/rutzhaircutz_" target="_blank">
+📸 INSTAGRAM
+</a>
+
+<a href="https://maps.app.goo.gl/rrzZ6UpCqarjUVSF9?g_st=ic" target="_blank">
+📍 LOKASI
+</a>
+
+</div>
+
+</body>
+</html>lg
